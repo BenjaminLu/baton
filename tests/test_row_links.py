@@ -66,7 +66,7 @@ class RowNumberLeadsToTheMap(unittest.TestCase):
     def setUpClass(cls):
         spec = copy.deepcopy(GOOD)
         rows = spec["sections"][2]["rows"]
-        rows.append(dict(rows[0], at="br", mode={"en": "biz-relay down"}, state="unhandled"))
+        rows.append(dict(rows[0], at="br", mode={"en": "order-relay down"}, state="unhandled"))
         rows.append(dict(rows[0], at="nowhere", mode={"en": "a row whose place is not drawn"}))
         # a hostile system id cannot break out of the place id or the link
         spec["systems"]["systems"].append({"id": '"><img src=x onerror="' + on("sys") + '">', "name": {"en": "x"}})
