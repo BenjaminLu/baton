@@ -8,11 +8,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from verify import check_failures, check_system_map  # noqa: E402
 
 E = lambda s: {"en": s}
-SVG = ('<svg><text data-en="biz-relay (Rails)">biz-relay (Rails)</text><text data-en="Gateway API">x</text>'
+SVG = ('<svg><text data-en="order-relay (Rails)">order-relay (Rails)</text><text data-en="Gateway API">x</text>'
        '<text data-en="FCM / APNs">x</text><text data-en="Ops admin">x</text></svg>')
 GOOD = {
     "systems": {"state": "after",
-                "systems": [{"id": "br", "name": E("biz-relay")}, {"id": "api", "name": E("Gateway API")},
+                "systems": [{"id": "br", "name": E("order-relay")}, {"id": "api", "name": E("Gateway API")},
                             {"id": "fcm", "name": E("FCM / APNs")}],
                 "groups": {"gw": {"name": E("Push Gateway"), "parts": ["api"]}}},
     "sections": [

@@ -123,4 +123,4 @@ optional `export_pdf.py` prints that same HTML to a language-specific PDF
 (not part of the default build). Diagram correctness is then checked by eye
 in a real browser — that is the gate.
 
-MIT.
+MIT. See [LICENSE](LICENSE).
