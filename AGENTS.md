@@ -51,6 +51,11 @@ the contract in `references/diagrams.md`. No script stands between you and
 any of that —
 `references/pipeline.md` walks the whole build.
 
+Architecture, sequence, DB lifecycle and table maps need no drawing: describe
+them as data (`references/components.md` § Drawn from data;
+`examples/packet.json` is a full packet). A page is one conclusion and one
+picture; `verify.py` fails a fuller one.
+
 Only three scripts exist, all mechanical on purpose. They live in `scripts/`
 next to this file and **locate their own siblings** (template, assets) via
 their file path, so they run from any working directory:

@@ -423,7 +423,7 @@ class RenderedFailures(unittest.TestCase):
         self.assertIn("no code reference", self.out["refused"])
         self.assertEqual(self.out["nosig"], 2 + self.n_hostile)   # api>worker, planned cache, hostile rows
         self.assertEqual(self.out["planned"], 1)
-        self.assertEqual(self.out["pins"], ["1", '"><b>'])
+        self.assertEqual(self.out["pins"], ["finding 1", 'finding "><b>'])
         self.assertIn("ktag ", self.out["states"])    # "toString" renders as state not given
         self.assertEqual(self.out["imgs"], 0)
         self.assertIn("ktag ok", self.out["states"])
