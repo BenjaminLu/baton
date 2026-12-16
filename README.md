@@ -33,11 +33,10 @@ asking you to pick:
 Any coding work qualifies — a merged feature, a debugging session, a
 refactor, an incident, a security fix, a local experiment with no branch. A
 repo helps; it is not required. Every route produces the same kind of page:
-an outline you walk, diagrams drawn by the `diagram-design` skill from the
-repo's own design docs and embedded as static inline SVG (architecture, an
-interactive state machine linked to the database write behind each state,
-sequence, the DB lifecycle as transactions, before/after, attack-path for a
-security fix), a three-language switch (EN / 繁 / 简), and a one-click
+one conclusion and one picture per page, details on a click. The system
+architecture with its flows, the sequence step by step, the DB lifecycle with
+the rows each step writes, the table map and before/after are drawn from data;
+anything else is drawn by the `diagram-design` skill. Plus a three-language switch (EN / 繁 / 简), and a one-click
 **copy the context to your AI**. It works offline and inside a sandboxed
 iframe.
 
@@ -98,15 +97,19 @@ someone who doesn't read code.
 ## Requirements
 Python 3 (standard library only), `git`, and `gh` for pull-request context
 (optional — degrades gracefully). Two other skills do the parts baton does
-not: `diagram-design` draws every diagram as static inline SVG — no runtime
-diagram library, no network at view time — and `eli5` rewrites the page for
+not: `diagram-design` draws the figures baton has no component for, as static
+inline SVG — no network at view time — and `eli5` rewrites the page for
 a reader who does not read code.
+
+The page embeds the Geist and Geist Mono fonts, under the SIL Open Font License
+1.1 (`templates/fonts/OFL.txt`).
 
 ## How it's built
 This repository *is* the skill directory: `SKILL.md` at the root decides the
 route and carries the rules that differ by route; `references/pipeline.md`
 is the whole method; `references/diagrams.md` the diagram vocabulary;
-`references/spec.md` the packet spec; `templates/packet.html` the page. The
+`references/spec.md` the packet spec; `templates/packet.html` the page;
+`examples/packet.json` a packet that uses every component. The
 agent does the extraction itself — `gh` for the pull request, `git
 merge-base` for the boundary, reading for the design docs and migrations,
 its own session for the history — and invokes the `diagram-design` skill to
